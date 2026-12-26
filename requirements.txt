@@ -1,0 +1,6 @@
+PySide6==6.12.0
+psutil==7.0.0
+pywin32==310
+PyYAML==6.0.2
+PyInstaller==6.20.0
+maxminddb==3.3.0
